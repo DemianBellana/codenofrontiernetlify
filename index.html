@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeNoFrontier — Desarrollo Web a medida</title>
+  <meta name="description"
+    content="CodeNoFrontier: desarrollo web a medida en Buenos Aires. Sitios rápidos, landing pages y modernización de webs existentes.">
+  <link rel="canonical" href="https://www.codenofrontier.com/">
+  <meta property="og:title" content="CodeNoFrontier — Desarrollo Web a medida">
+  <meta property="og:description"
+    content="CodeNoFrontier: desarrollo web a medida en Buenos Aires. Sitios rápidos, landing pages y modernización de webs existentes.">
+  <meta property="og:image" content="https://www.codenofrontier.com/hero.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.codenofrontier.com/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <nav class="navbar" id="navbar">
+    <a href="#" class="brand">codeno<em>frontier</em></a>
+    <div class="nav-links" id="navLinks">
+      <a href="#servicios">Servicios</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#tecnologias">Tecnología</a>
+      <a href="#precios">Precios</a>
+      <a href="#contacto" class="nav-link-cta">Cotizar proyecto</a>
+    </div>
+    <a href="#contacto" class="nav-cta">Cotizar proyecto</a>
+    <button class="nav-burger" id="navBurger" type="button" aria-label="Abrir menú" aria-expanded="false"
+      aria-controls="navLinks">☰</button>
+  </nav>
+
+  <header class="hero">
+    <picture>
+      <source media="(max-width: 860px)" srcset="celu.png">
+      <img src="hero.png" alt="CodeNoFrontier - Soluciones digitales sin límites" class="hero-img">
+    </picture>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="badge hide-mobile"><span class="badge-dot" aria-hidden="true"></span>Disponible para nuevos proyectos</span>
+      <h1>Desarrollo Web</h1>
+      <p>Convertimos ideas en productos digitales rápidos, sólidos y con diseño propio. Sin plantillas genéricas.</p>
+      <div class="hero-actions">
+        <a href="#contacto" class="btn-primary">Quiero mi proyecto</a>
+        <a href="#portfolio" class="btn-ghost hide-mobile">Ver trabajos</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="servicios" id="servicios">
+      <span class="eyebrow">Servicios</span>
+      <h2>En qué te podemos ayudar</h2>
+      <div class="mobile-carousel" data-carousel data-carousel-item="servicio">
+        <div class="grid grid-3 carousel-track" role="region" aria-label="Servicios">
+          <div class="card">
+            <span class="card-num">01</span>
+            <h3>Sitios web</h3>
+            <p>Creamos landing pages, sitios corporativos, e-commerce y aplicaciones web a medida, con diseños modernos,
+              100% responsive, rápidos y optimizados para brindar la mejor experiencia en cualquier dispositivo.
+            </p>
+          </div>
+          <div class="card">
+            <span class="card-num">02</span>
+            <h3>Modernización</h3>
+            <p>Modernizamos proyectos existentes, mejoramos el rendimiento, el SEO, la seguridad e incorporamos nuevas
+              funcionalidades para que tu sitio evolucione junto a tu negocio.</p>
+          </div>
+          <div class="card">
+            <span class="card-num">03</span>
+            <h3>Community Manager</h3>
+            <p>Gestionamos tus redes sociales con estrategia, calendario de contenidos, diseño de piezas y seguimiento
+              para hacer crecer tu comunidad y atraer nuevos clientes.</p>
+          </div>
+        </div>
+        <div class="carousel-controls" aria-label="Controles del carrusel de servicios">
+          <button class="carousel-btn" data-carousel-prev type="button" aria-label="Servicio anterior">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+          </button>
+          <div class="carousel-dots" data-carousel-dots></div>
+          <button class="carousel-btn" data-carousel-next type="button" aria-label="Siguiente servicio">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio" id="portfolio">
+      <span class="eyebrow">Portfolio</span>
+      <h2>Algunos proyectos</h2>
+      <div class="mobile-carousel" data-carousel data-carousel-item="proyecto">
+        <div class="grid grid-2 carousel-track" role="region" aria-label="Portfolio">
+          <a href="https://melquigrafias.com/" target="_blank" rel="noopener" class="project-card-link">
+            <article class="project-card" style="--pc1:#e8447a; --pc2:#ff8fab;">
+              <div class="project-visual">
+                <img src="melquigrafias.png" alt="Melisa Quiroga - Portfolio" loading="lazy" decoding="async">
+              </div>
+              <div class="project-body">
+                <h3>Melisa Quiroga</h3>
+                <span class="project-tag">Fotografía &amp; Video</span>
+                <p>Portfolio con estética scrapbook, animaciones GSAP y galería tipo polaroid para mostrar su trabajo
+                  audiovisual.</p>
+              </div>
+            </article>
+          </a>
+          <a href="https://agenciadrone.netlify.app/" target="_blank" rel="noopener" class="project-card-link">
+            <article class="project-card" style="--pc1:#0f172a; --pc2:#22d3ee;">
+              <div class="project-visual">
+                <img src="cenit.jpg" alt="CENIT - Estudio de Producción Audiovisual" loading="lazy" decoding="async">
+              </div>
+              <div class="project-body">
+                <h3>CENIT</h3>
+                <span class="project-tag">Producción Audiovisual &amp; Drone</span>
+                <p>Sitio web para estudio de producción audiovisual con tomas aéreas con drone 4K, fotografía comercial,
+                  reels y contacto directo.</p>
+              </div>
+            </article>
+          </a>
+        </div>
+        <div class="carousel-controls" aria-label="Controles del carrusel de portfolio">
+          <button class="carousel-btn" data-carousel-prev type="button" aria-label="Proyecto anterior">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+          </button>
+          <div class="carousel-dots" data-carousel-dots></div>
+          <button class="carousel-btn" data-carousel-next type="button" aria-label="Siguiente proyecto">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="tecnologias" id="tecnologias">
+      <span class="eyebrow">Stack</span>
+      <h2>Tecnología moderna</h2>
+      <div class="tech-marquee">
+        <div class="tech-marquee-track">
+          <div class="tech-strip">
+            <span>React</span><span>TypeScript</span><span>Tailwind CSS</span>
+            <span>Framer Motion</span><span>GSAP</span><span>Three.js</span><span>Node.js</span>
+          </div>
+          <div class="tech-strip" aria-hidden="true">
+            <span>React</span><span>TypeScript</span><span>Tailwind CSS</span>
+            <span>Framer Motion</span><span>GSAP</span><span>Three.js</span><span>Node.js</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="precios" id="precios">
+      <span class="eyebrow">Precios</span>
+      <h2>Cada proyecto es distinto</h2>
+      <p class="precios-sub">Los valores dependen del alcance. Contanos qué necesitás y te armamos una cotización a
+        medida.</p>
+      <div class="mobile-carousel" data-carousel data-carousel-item="plan">
+        <div class="grid grid-2 carousel-track" role="region" aria-label="Planes y precios">
+          <div class="price-card">
+            <h3>Sitio web</h3>
+            <p class="price-desc">Landing page o sitio institucional diseñado desde cero para representar tu marca y
+              convertir visitantes en clientes.</p>
+            <ul class="price-features">
+              <li><span>✓</span> Diseño personalizado</li>
+              <li><span>✓</span> Adaptable a celulares, tablets y PC</li>
+              <li><span>✓</span> Optimización SEO básica</li>
+              <li><span>✓</span> Alto rendimiento y carga rápida</li>
+            </ul>
+            <span class="price-tag">Solicitar presupuesto</span>
+            <a href="#" target="_blank" rel="noopener" class="btn-outline" id="btnPlanWeb">Consultar</a>
+          </div>
+          <div class="price-card featured">
+            <span class="price-badge">Más elegido</span>
+            <h3>Sitio + animaciones</h3>
+            <p class="price-desc">Landing con animaciones y transiciones avanzadas para proyectos que buscan destacar y
+              lograr un gran impacto visual.</p>
+            <ul class="price-features">
+              <li><span>✓</span> Todo lo de Sitio Web</li>
+              <li><span>✓</span> Animaciones e interacciones (GSAP)</li>
+              <li><span>✓</span> Efectos al hacer scroll</li>
+              <li><span>✓</span> Diseño interactivo de alta gama</li>
+            </ul>
+            <span class="price-tag">Quiero este proyecto</span>
+            <a href="#" target="_blank" rel="noopener" class="btn-primary" id="btnPlanAnim">Consultar</a>
+          </div>
+        </div>
+        <div class="carousel-controls" aria-label="Controles del carrusel de precios">
+          <button class="carousel-btn" data-carousel-prev type="button" aria-label="Plan anterior">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+          </button>
+          <div class="carousel-dots" data-carousel-dots></div>
+          <button class="carousel-btn" data-carousel-next type="button" aria-label="Siguiente plan">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="contacto" id="contacto">
+      <div class="contacto-window">
+        <div class="contacto-window-head">Contacto — CodeNoFrontier</div>
+        <div class="contacto-window-content">
+          <h2>Contanos tu proyecto</h2>
+          <p>Respondemos rápido y sin vueltas. El primer paso es una charla.</p>
+          <a class="btn-wsp contacto-window-btn" id="wspLink" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+              <path
+                d="M12.001 2C6.478 2 2 6.477 2 12c0 1.986.583 3.83 1.588 5.383L2 22l4.735-1.55A9.953 9.953 0 0012.001 22C17.523 22 22 17.523 22 12S17.523 2 12.001 2zm0 18.062a8.05 8.05 0 01-4.104-1.123l-.294-.175-2.81.92.938-2.738-.191-.281A8.06 8.06 0 013.94 12c0-4.45 3.61-8.061 8.06-8.061 4.45 0 8.061 3.61 8.061 8.061 0 4.45-3.61 8.061-8.06 8.061z" />
+            </svg>
+            Escribinos por WhatsApp
+          </a>
+          <div class="contacto-payments" aria-label="Formas de pago aceptadas">
+            <span class="contacto-payments-label">Formas de pago · Aceptamos pagos desde todo el mundo</span>
+            <div class="contacto-payments-list">
+              <span class="payment-pill">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944.901C5.026.382 5.474 0 5.998 0h7.46c2.57 0 4.578.543 5.69 1.81 1.01 1.15 1.304 2.42 1.012 4.287-.023.143-.047.288-.077.437-.983 5.05-4.349 6.797-8.647 6.797h-2.19c-.524 0-.968.382-1.05.9l-1.12 7.106zm14.146-14.42a3.35 3.35 0 0 0-.607-.541c-.013.076-.026.175-.041.254-.93 4.778-4.005 7.201-9.138 7.201h-2.19a.563.563 0 0 0-.556.479l-1.187 7.527h-.506l-.24 1.516a.56.56 0 0 0 .554.647h3.882c.46 0 .85-.334.922-.788.06-.26.76-4.852.816-5.09a.932.932 0 0 1 .923-.788h.58c3.76 0 6.705-1.528 7.565-5.946.36-1.847.174-3.388-.777-4.471z" />
+                </svg>
+                PayPal
+              </span>
+              <span class="payment-pill">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12 2 6.5 7.5l2.1 2.1L12 6.2l3.4 3.4 2.1-2.1L12 2zm-7.9 7.9L2 12l2.1 2.1L6.2 12 4.1 9.9zm15.8 0L17.8 12l2.1 2.1L22 12l-2.1-2.1zM12 9.2 9.2 12 12 14.8 14.8 12 12 9.2zm-3.4 5.2-2.1 2.1L12 22l5.5-5.5-2.1-2.1L12 17.8l-3.4-3.4z" />
+                </svg>
+                Binance USDT
+              </span>
+              <span class="payment-pill">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 10h18M5 10v8M9 10v8M15 10v8M19 10v8M2 18h20M12 2 2 7v3h20V7L12 2z" />
+                </svg>
+                Transferencia bancaria
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span class="brand">codeno<em>frontier</em></span>
+      <p>© <span id="year"></span> CodeNoFrontier — Buenos Aires, Argentina</p>
+    </div>
+  </footer>
+
+  <div class="social-float-group" id="socialGroup">
+    <div class="social-list">
+      <a class="social-float fb" href="https://www.facebook.com/profile.php?id=61587435628952" target="_blank"
+        rel="noopener" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+          <path
+            d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+        </svg>
+      </a>
+      <a class="social-float ig" href="https://www.instagram.com/codenofrontier/" target="_blank" rel="noopener"
+        aria-label="Instagram">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+          <path
+            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+        </svg>
+      </a>
+      <a class="social-float ln" href="https://www.linkedin.com/company/codenofrontier/?viewAsMember=true"
+        target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+          <path
+            d="M22.23 0H1.77C.8 0 0 .77 0 1.72v20.56C0 23.23.8 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.72V1.72C24 .77 23.2 0 22.23 0zM7.12 20.45H3.56V9H7.12v11.45zM5.34 7.43c-1.14 0-2.06-.92-2.06-2.06 0-1.14.92-2.06 2.06-2.06 1.14 0 2.06.92 2.06 2.06 0 1.14-.92 2.06-2.06 2.06zm15.11 13.02h-3.56v-5.6c0-1.34-.03-3.05-1.86-3.05-1.86 0-2.14 1.45-2.14 2.95v5.7h-3.56V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29z" />
+        </svg>
+      </a>
+    </div>
+    <button class="social-toggle" id="socialToggle" type="button" aria-label="Mostrar redes sociales"
+      aria-expanded="false">
+      <span class="social-toggle-text">REDES</span>
+      <span class="social-toggle-arrow" aria-hidden="true">‹</span>
+    </button>
+  </div>
+
+  <div class="share-float-group" id="shareGroup">
+    <div class="share-menu" id="shareMenu" role="menu" aria-label="Compartir sitio">
+      <a class="share-item" id="shareWsp" href="#" target="_blank" rel="noopener" role="menuitem">
+        <span class="share-icon wsp" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+            <path
+              d="M12.001 2C6.478 2 2 6.477 2 12c0 1.986.583 3.83 1.588 5.383L2 22l4.735-1.55A9.953 9.953 0 0012.001 22C17.523 22 22 17.523 22 12S17.523 2 12.001 2zm0 18.062a8.05 8.05 0 01-4.104-1.123l-.294-.175-2.81.92.938-2.738-.191-.281A8.06 8.06 0 013.94 12c0-4.45 3.61-8.061 8.06-8.061 4.45 0 8.061 3.61 8.061 8.061 0 4.45-3.61 8.061-8.06 8.061z" />
+          </svg>
+        </span>
+        WhatsApp
+      </a>
+      <a class="share-item" id="shareFb" href="#" target="_blank" rel="noopener" role="menuitem">
+        <span class="share-icon fb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor">
+            <path
+              d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+          </svg>
+        </span>
+        Facebook
+      </a>
+      <a class="share-item" id="shareLn" href="#" target="_blank" rel="noopener" role="menuitem">
+        <span class="share-icon ln" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor">
+            <path
+              d="M22.23 0H1.77C.8 0 0 .77 0 1.72v20.56C0 23.23.8 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.72V1.72C24 .77 23.2 0 22.23 0zM7.12 20.45H3.56V9H7.12v11.45zM5.34 7.43c-1.14 0-2.06-.92-2.06-2.06 0-1.14.92-2.06 2.06-2.06 1.14 0 2.06.92 2.06 2.06 0 1.14-.92 2.06-2.06 2.06zm15.11 13.02h-3.56v-5.6c0-1.34-.03-3.05-1.86-3.05-1.86 0-2.14 1.45-2.14 2.95v5.7h-3.56V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29z" />
+          </svg>
+        </span>
+        LinkedIn
+      </a>
+      <a class="share-item" id="shareX" href="#" target="_blank" rel="noopener" role="menuitem">
+        <span class="share-icon x" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor">
+            <path
+              d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+          </svg>
+        </span>
+        X (Twitter)
+      </a>
+      <button class="share-item" id="shareCopy" type="button" role="menuitem">
+        <span class="share-icon copy" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+          </svg>
+        </span>
+        <span id="shareCopyLabel">Copiar link</span>
+      </button>
+      <button class="share-item" id="shareNative" type="button" role="menuitem" hidden>
+        <span class="share-icon native" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="18" cy="5" r="3" />
+            <circle cx="6" cy="12" r="3" />
+            <circle cx="18" cy="19" r="3" />
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+          </svg>
+        </span>
+        Más apps...
+      </button>
+    </div>
+    <button class="share-float" id="shareToggle" type="button" aria-label="Compartir este sitio"
+      aria-expanded="false" aria-controls="shareMenu">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="18" cy="5" r="3" />
+        <circle cx="6" cy="12" r="3" />
+        <circle cx="18" cy="19" r="3" />
+        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
+        <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+      </svg>
+      <span>Share</span>
+    </button>
+  </div>
+
+  <a class="wsp-float" id="wspFloat" href="#" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">
+    <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+      <path
+        d="M12.001 2C6.478 2 2 6.477 2 12c0 1.986.583 3.83 1.588 5.383L2 22l4.735-1.55A9.953 9.953 0 0012.001 22C17.523 22 22 17.523 22 12S17.523 2 12.001 2zm0 18.062a8.05 8.05 0 01-4.104-1.123l-.294-.175-2.81.92.938-2.738-.191-.281A8.06 8.06 0 013.94 12c0-4.45 3.61-8.061 8.06-8.061 4.45 0 8.061 3.61 8.061 8.061 0 4.45-3.61 8.061-8.06 8.061z" />
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
