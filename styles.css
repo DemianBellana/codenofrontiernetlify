@@ -1290,82 +1290,179 @@ section h2 {
 }
 
 .contacto-browser-body {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  background: linear-gradient(135deg, var(--violet) 0%, var(--blue) 100%);
-  padding: 48px 32px 42px;
+  background: #ffffff;
+  color: #202124;
   text-align: center;
-  color: #ffffff;
+  display: flex;
+  flex-direction: column;
 }
 
-.contacto-browser-body::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: url("contacto-bg.jpg") center / cover no-repeat;
-  opacity: 0.22;
-  pointer-events: none;
-  z-index: 0;
-}
-
-.contacto-browser-body > * {
-  position: relative;
-  z-index: 1;
-}
-
-.contacto-browser-body h2 {
-  color: #ffffff;
-  margin-bottom: 12px;
-  font-size: clamp(1.75rem, 3vw, 2.3rem);
-  text-shadow: 0 2px 12px rgba(11, 11, 20, 0.25);
-}
-
-.contacto-browser-body p {
-  color: rgba(255, 255, 255, 0.94);
-  font-size: 1.02rem;
+.google-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 14px;
+  padding: 14px 20px 6px;
+  font-size: 0.78rem;
   font-weight: 500;
-  max-width: 480px;
-  margin: 0 auto 28px;
-  text-shadow: 0 1px 10px rgba(11, 11, 20, 0.22);
+  color: #5f6368;
+  user-select: none;
 }
 
+.google-topbar svg {
+  color: #5f6368;
+}
+
+.google-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--violet), var(--blue));
+  color: #ffffff;
+  font-family: var(--display);
+  font-size: 0.72rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.google-stage {
+  padding: 20px 28px 34px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.google-wordmark {
+  font-family: 'Space Grotesk', var(--display);
+  font-size: clamp(1.9rem, 4.2vw, 2.75rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+  margin-bottom: 22px;
+  user-select: none;
+}
+
+.google-wordmark .g-blue {
+  color: #4285F4;
+}
+
+.google-wordmark .g-red {
+  color: #EA4335;
+}
+
+.google-wordmark .g-yellow {
+  color: #FBBC05;
+}
+
+.google-wordmark .g-green {
+  color: #34A853;
+}
+
+.google-search-bar {
+  width: 100%;
+  max-width: 520px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #ffffff;
+  border: 1px solid #dfe1e5;
+  border-radius: 999px;
+  padding: 12px 18px;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 8px rgba(32, 33, 36, 0.08);
+  transition: box-shadow 0.22s var(--ease), border-color 0.22s var(--ease);
+}
+
+.google-search-bar:hover {
+  border-color: rgba(223, 225, 229, 0);
+  box-shadow: 0 4px 16px rgba(32, 33, 36, 0.16);
+}
+
+.google-search-icon {
+  color: #9aa0a6;
+  flex-shrink: 0;
+}
+
+.contacto-browser-body h2.google-search-query {
+  margin: 0;
+  flex: 1;
+  text-align: left;
+  font-family: var(--body);
+  font-size: clamp(0.98rem, 2vw, 1.1rem);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+  color: #202124;
+}
+
+.google-search-tools {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.google-subtitle {
+  color: #5f6368;
+  font-size: 0.96rem;
+  font-weight: 400;
+  max-width: 460px;
+  margin: 0 auto 24px;
+  line-height: 1.55;
+}
+
+/*
+ * From Uiverse.io by Shakil-Babu - https://uiverse.io/Shakil-Babu/moody-mule-8
+ * MIT License, Copyright (c) Shakil-Babu (Babu)
+ */
 .btn-wsp {
   position: relative;
   gap: 10px;
-  background: #fff;
-  color: var(--dark);
-  padding: 15px 30px;
-  box-shadow: 0 10px 26px rgba(11, 11, 20, 0.2);
+  background-color: #00BFA6;
+  padding: 14px 36px;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.86rem;
+  cursor: pointer;
+  border-radius: 10px;
+  border: 2px dashed #00BFA6;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+  transition: 0.4s;
 }
 
 .btn-wsp svg {
-  color: #25D366;
+  color: currentColor;
   flex-shrink: 0;
 }
 
 .btn-wsp:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 14px 32px rgba(11, 11, 20, 0.28);
+  transition: 0.4s;
+  border: 2px dashed #00BFA6;
+  background-color: #fff;
+  color: #00BFA6;
 }
 
 .btn-wsp:active {
-  transform: translateY(0) scale(0.98);
+  background-color: #87dbd0;
+  color: #fff;
 }
 
 .contacto-payments {
-  margin-top: 32px;
-  padding-top: 24px;
-  border-top: 1px solid rgba(255, 255, 255, 0.24);
+  background: #f2f2f2;
+  border-top: 1px solid #dadce0;
+  padding: 20px 24px 24px;
 }
 
 .contacto-payments-label {
   display: block;
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: rgba(255, 255, 255, 0.92);
+  color: #5f6368;
   margin-bottom: 14px;
 }
 
@@ -1380,23 +1477,23 @@ section h2 {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: rgba(255, 255, 255, 0.96);
-  color: var(--dark);
-  border: 1px solid rgba(255, 255, 255, 0.65);
+  background: #ffffff;
+  color: #202124;
+  border: 1px solid #dadce0;
   border-radius: 999px;
-  box-shadow: 0 6px 16px rgba(11, 11, 20, 0.16);
+  box-shadow: 0 1px 3px rgba(32, 33, 36, 0.08);
   padding: 8px 16px;
   font-size: 0.85rem;
   font-weight: 600;
   line-height: 1.2;
   cursor: pointer;
-  transition: transform 0.2s var(--ease), box-shadow 0.2s var(--ease), background-color 0.2s var(--ease);
+  transition: transform 0.2s var(--ease), box-shadow 0.2s var(--ease), border-color 0.2s var(--ease);
 }
 
 .payment-pill:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 22px rgba(11, 11, 20, 0.24);
-  background: #ffffff;
+  border-color: #c6c9ce;
+  box-shadow: 0 4px 12px rgba(32, 33, 36, 0.14);
 }
 
 .payment-pill:active {
@@ -1414,7 +1511,7 @@ section h2 {
 }
 
 .secondary-contact a {
-  color: #ffffff;
+  color: var(--violet);
   text-decoration: underline;
 }
 
@@ -1941,7 +2038,20 @@ html.js-reveal .reveal:not(.is-visible) {
   }
 
   .contacto-browser-body {
-    padding: 36px 20px 32px;
+    padding: 0;
+  }
+
+  .google-stage {
+    padding: 16px 18px 28px;
+  }
+
+  .google-search-bar {
+    padding: 10px 14px;
+    gap: 10px;
+  }
+
+  .contacto-payments {
+    padding: 18px 16px 22px;
   }
 
   .hide-mobile {
