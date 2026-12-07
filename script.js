@@ -478,3 +478,14 @@ if (shareGroup && shareToggle) {
     });
   }
 }
+
+// Botón copiar del widget Terminal en el hero
+const heroTermCopy = document.getElementById("heroTermCopy");
+if (heroTermCopy) {
+  heroTermCopy.addEventListener("click", () => {
+    const cmdText = "npx create-react-app@latest";
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(cmdText).catch(() => {});
+    }
+  });
+}
