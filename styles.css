@@ -696,67 +696,203 @@ section h2 {
   line-height: 1.65;
 }
 
-.carousel-controls {
-  display: none;
+/*
+ * From Uiverse.io by Prince4fff - https://uiverse.io/Prince4fff/slippery-baboon-37
+ * MIT License, Copyright (c) Prince4fff (Prince)
+ */
+.servicios .service-corner-card,
+.precios .price-card {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background-color: #f2f8f9;
+  border: 1px solid #e2eef0;
+  border-radius: 12px;
+  text-decoration: none;
+  z-index: 0;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow 0.25s ease-out, border-color 0.25s ease-out;
 }
 
-/*
- * From Uiverse.io by bhaveshxrawat - https://uiverse.io/bhaveshxrawat/dangerous-quail-58
- * MIT License, Copyright (c) bhaveshxrawat (Bhavesh Rawat)
- */
-.servicios .card,
-.precios .price-card {
-  position: relative;
-  overflow: hidden;
-  border: none;
-  background: var(--line);
-  isolation: isolate;
+.servicios .service-corner-card {
+  padding: 34px 28px;
 }
 
 .precios .price-card.featured {
-  background: rgba(79, 63, 240, 0.24);
+  border-color: rgba(0, 131, 141, 0.45);
+  box-shadow: 0 14px 32px rgba(0, 131, 141, 0.14);
 }
 
-.servicios .card::before,
+.servicios .service-corner-card::before,
 .precios .price-card::before {
-  content: '';
+  content: "";
   position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 140px;
-  height: max(240%, 760px);
-  background-image: linear-gradient(180deg, rgb(0, 183, 255), rgb(255, 48, 255));
-  animation: uiverseRotBG 3s linear infinite;
-  transition: all 0.2s linear;
-  pointer-events: none;
-  z-index: 0;
+  z-index: -1;
+  top: -16px;
+  right: -16px;
+  background: #00838d;
+  height: 32px;
+  width: 32px;
+  border-radius: 32px;
+  transform: scale(1);
+  transform-origin: 50% 50%;
+  transition: transform 0.28s ease-out;
 }
 
-.servicios .card::after,
-.precios .price-card::after {
-  content: '';
+.servicios .service-corner-card:hover,
+.precios .price-card:hover {
+  transform: none;
+  border-color: #00838d;
+  box-shadow: var(--shadow-md);
+}
+
+.servicios .service-corner-card:hover::before {
+  transform: scale(36);
+}
+
+.precios .price-card:hover::before {
+  transform: scale(46);
+}
+
+.servicios .service-corner-card .go-corner,
+.precios .price-card .go-corner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   position: absolute;
-  background: var(--surface);
-  inset: 3px;
-  border-radius: calc(var(--radius) - 3px);
-  pointer-events: none;
-  z-index: 0;
+  width: 36px;
+  height: 36px;
+  overflow: hidden;
+  top: 0;
+  right: 0;
+  background-color: #00838d;
+  border-radius: 0 10px 0 32px;
 }
 
-.servicios .card > *,
-.precios .price-card > * {
-  position: relative;
-  z-index: 1;
+.servicios .service-corner-card .go-arrow,
+.precios .price-card .go-arrow {
+  margin-top: -4px;
+  margin-right: -4px;
+  color: #ffffff;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 1rem;
+  font-weight: 700;
 }
 
-@keyframes uiverseRotBG {
-  from {
-    transform: translate(-50%, -50%) rotate(0deg);
-  }
+.servicios .service-corner-card .card-num {
+  color: #00838d;
+  opacity: 0.55;
+  transition: color 0.3s ease-out, opacity 0.3s ease-out;
+}
 
-  to {
-    transform: translate(-50%, -50%) rotate(360deg);
-  }
+.servicios .service-corner-card h3,
+.precios .price-card h3 {
+  color: #262626;
+  transition: color 0.3s ease-out;
+}
+
+.servicios .service-corner-card p.small,
+.precios .price-card p {
+  color: #666666;
+  transition: color 0.3s ease-out;
+}
+
+.servicios .service-corner-card p.small {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.62;
+}
+
+.servicios .service-corner-card:hover .card-num {
+  color: rgba(255, 255, 255, 0.85);
+  opacity: 1;
+}
+
+.servicios .service-corner-card:hover h3,
+.precios .price-card:hover h3 {
+  color: #ffffff;
+}
+
+.servicios .service-corner-card:hover p.small,
+.precios .price-card:hover p {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.precios .price-card .price-badge {
+  background: #00838d;
+  box-shadow: 0 6px 14px rgba(0, 131, 141, 0.25);
+  transition: background-color 0.3s ease-out, color 0.3s ease-out;
+}
+
+.precios .price-card:hover .price-badge {
+  background: #ffffff;
+  color: #00838d;
+}
+
+.precios .price-card .price-features li {
+  transition: color 0.3s ease-out;
+}
+
+.precios .price-card .price-features li span {
+  background: rgba(0, 131, 141, 0.14);
+  color: #00838d;
+  transition: background-color 0.3s ease-out, color 0.3s ease-out;
+}
+
+.precios .price-card:hover .price-features li {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.precios .price-card:hover .price-features li span {
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+
+.precios .price-card .price-tag {
+  color: #00838d;
+  border-top-color: rgba(0, 131, 141, 0.18);
+  transition: color 0.3s ease-out, border-color 0.3s ease-out;
+}
+
+.precios .price-card:hover .price-tag {
+  color: #ffffff;
+  border-top-color: rgba(255, 255, 255, 0.28);
+}
+
+.precios .price-card .btn-outline {
+  color: #00838d;
+  border-color: rgba(0, 131, 141, 0.55);
+}
+
+.precios .price-card:hover .btn-outline {
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.85);
+}
+
+.precios .price-card .btn-outline:hover {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #00838d;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.precios .price-card .btn-primary {
+  background: #00838d;
+  box-shadow: 0 6px 18px rgba(0, 131, 141, 0.28);
+}
+
+.precios .price-card:hover .btn-primary {
+  background: #ffffff;
+  color: #00838d;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.carousel-controls {
+  display: none;
 }
 
 /* PORTFOLIO */
@@ -995,7 +1131,7 @@ section h2 {
 }
 
 .price-card.featured:hover {
-  box-shadow: 0 20px 42px rgba(79, 63, 240, 0.2);
+  box-shadow: 0 18px 36px rgba(0, 131, 141, 0.22);
 }
 
 .price-badge {
@@ -2268,11 +2404,6 @@ html.js-reveal .reveal:not(.is-visible) {
   html.js-reveal .reveal:not(.is-visible) {
     opacity: 1;
     transform: none;
-  }
-
-  .servicios .card::before,
-  .precios .price-card::before {
-    transform: translate(-50%, -50%) rotate(45deg);
   }
 
   .tech-marquee {
