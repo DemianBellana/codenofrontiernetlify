@@ -1862,6 +1862,357 @@ footer p {
   background: linear-gradient(135deg, var(--violet), var(--blue));
 }
 
+/* RULETA FLOTANTE Y MODAL */
+.wheel-float {
+  position: fixed;
+  bottom: calc(92px + var(--float-bottom-offset, 0px));
+  right: 24px;
+  z-index: 100;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 16px 0 12px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(255, 127, 80, 0.55);
+  background: var(--surface);
+  color: var(--dark);
+  font-family: var(--display);
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(11, 11, 20, 0.14), 0 0 0 0 rgba(255, 127, 80, 0.4);
+  transition: transform 0.22s var(--ease), box-shadow 0.22s var(--ease), border-color 0.22s var(--ease);
+}
+
+.wheel-float:hover {
+  transform: translateY(-2px);
+  border-color: coral;
+  box-shadow: 0 12px 28px rgba(255, 127, 80, 0.28);
+}
+
+.wheel-float-icon {
+  flex-shrink: 0;
+  transition: transform 0.6s var(--ease);
+}
+
+.wheel-float:hover .wheel-float-icon {
+  transform: rotate(180deg);
+}
+
+.wheel-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(11, 11, 20, 0.72);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.25s var(--ease), visibility 0.25s;
+}
+
+.wheel-modal.active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.wheel-modal-box {
+  position: relative;
+  width: min(100%, 420px);
+  max-height: 92vh;
+  overflow-y: auto;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 32px 26px 28px;
+  text-align: center;
+  box-shadow: 0 24px 64px rgba(11, 11, 20, 0.32);
+  transform: translateY(14px) scale(0.97);
+  transition: transform 0.28s var(--ease);
+}
+
+.wheel-modal.active .wheel-modal-box {
+  transform: translateY(0) scale(1);
+}
+
+.wheel-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--cream);
+  color: var(--dark);
+  font-size: 0.95rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s var(--ease), color 0.2s var(--ease);
+}
+
+.wheel-close:hover {
+  background: var(--dark);
+  color: #fff;
+}
+
+.wheel-eyebrow {
+  display: inline-block;
+  font-family: var(--display);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: coral;
+  background: rgba(255, 127, 80, 0.12);
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.wheel-modal-box h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.wheel-sub {
+  margin: 0 auto 22px;
+  font-size: 0.9rem;
+  color: var(--gray);
+  line-height: 1.5;
+  max-width: 320px;
+}
+
+.wheel-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.wheel-stage[hidden],
+.wheel-result[hidden] {
+  display: none;
+}
+
+.wheel-wrap {
+  position: relative;
+  width: 236px;
+  height: 236px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wheel-pointer {
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 11px solid transparent;
+  border-right: 11px solid transparent;
+  border-top: 20px solid coral;
+  filter: drop-shadow(0 3px 6px rgba(11, 11, 20, 0.3));
+  z-index: 5;
+}
+
+.wheel-svg {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  box-shadow: 0 12px 30px rgba(11, 11, 20, 0.22), 0 0 0 5px var(--dark);
+  transition: transform 4.2s cubic-bezier(0.12, 0.85, 0.18, 1);
+  will-change: transform;
+}
+
+.wheel-hub {
+  position: absolute;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--dark);
+  border: 3px solid var(--dark);
+  font-family: var(--display);
+  font-size: 0.78rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(11, 11, 20, 0.25);
+  z-index: 4;
+}
+
+.wheel-spin-btn {
+  border: none;
+  min-width: 190px;
+}
+
+.wheel-spin-btn:disabled {
+  opacity: 0.65;
+  cursor: wait;
+  transform: none;
+}
+
+.wheel-result {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+/*
+ * From Uiverse.io by joe-watson-sbf - https://uiverse.io/joe-watson-sbf/little-goat-24
+ * MIT License, Copyright (c) joe-watson-sbf (Joseph Watzson)
+ */
+.wheel-flip-card {
+  background-color: transparent;
+  width: 240px;
+  height: 296px;
+  perspective: 1000px;
+  font-family: var(--display);
+  cursor: pointer;
+  outline: none;
+}
+
+.wheel-flip-card .title {
+  font-size: 1.45em;
+  font-weight: 900;
+  text-align: center;
+  margin: 0 0 8px;
+}
+
+.wheel-flip-card .flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.wheel-flip-card:hover .flip-card-inner,
+.wheel-flip-card.is-flipped .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.wheel-flip-card .flip-card-front,
+.wheel-flip-card .flip-card-back {
+  box-shadow: 0 8px 14px 0 rgba(0, 0, 0, 0.2);
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 18px;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  border: 1px solid coral;
+  border-radius: 1rem;
+}
+
+.wheel-flip-card .flip-card-front {
+  background: linear-gradient(
+    120deg,
+    bisque 60%,
+    rgb(255, 231, 222) 88%,
+    rgb(255, 211, 195) 40%,
+    rgba(255, 127, 80, 0.603) 48%
+  );
+  color: coral;
+}
+
+.wheel-flip-card .flip-card-front .flip-sub {
+  margin: 0;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #c2552d;
+}
+
+.wheel-flip-card .flip-card-back {
+  background: linear-gradient(
+    120deg,
+    rgb(255, 174, 145) 30%,
+    coral 88%,
+    bisque 40%,
+    rgb(255, 185, 160) 78%
+  );
+  color: white;
+  transform: rotateY(180deg);
+  gap: 8px;
+}
+
+.wheel-flip-card .flip-desc {
+  margin: 0;
+  font-family: var(--body);
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: #ffffff;
+  text-shadow: 0 1px 6px rgba(120, 35, 10, 0.35);
+}
+
+.wheel-flip-card .flip-code {
+  display: inline-block;
+  background: rgba(11, 11, 20, 0.22);
+  border: 1px dashed rgba(255, 255, 255, 0.8);
+  padding: 4px 12px;
+  border-radius: 8px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #fff;
+}
+
+.wheel-flip-card .flip-code[hidden] {
+  display: none;
+}
+
+.wheel-flip-card .flip-wsp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 6px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #d94d1e;
+  text-decoration: none;
+  font-family: var(--display);
+  font-size: 0.82rem;
+  font-weight: 700;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.16);
+  transition: transform 0.2s var(--ease), box-shadow 0.2s var(--ease);
+}
+
+.wheel-flip-card .flip-wsp-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.22);
+}
+
+.wheel-result-note {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--gray-light);
+}
+
 .social-float {
   width: 42px;
   height: 42px;
@@ -2277,6 +2628,23 @@ html.js-reveal .reveal:not(.is-visible) {
     height: 44px;
     padding: 0 16px;
     font-size: 0.85rem;
+  }
+
+  .wheel-float {
+    bottom: calc(80px + var(--float-bottom-offset, 0px));
+    right: 18px;
+    height: 40px;
+    padding: 0 13px 0 10px;
+    font-size: 0.8rem;
+  }
+
+  .wheel-modal-box {
+    padding: 26px 18px 24px;
+  }
+
+  .wheel-wrap {
+    width: 214px;
+    height: 214px;
   }
 
   /* MODAL / SOLAPA DE REDES MOBILE */
